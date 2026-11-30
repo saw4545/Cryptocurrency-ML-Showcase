@@ -126,6 +126,52 @@ Historical evaluation results should not be interpreted as guaranteed future pre
 
 ## 🖥️ Application Showcase
 
+The interactive Streamlit dashboard demonstrates cryptocurrency signal classification, market visualisation, explainable AI and historical prediction monitoring.
+
+### 🟢 BUY Signal Prediction
+
+![BUY Signal Dashboard](01_live_dashboard_buy.png)
+
+*Example of a BUY classification with indicative entry, stop-loss and take-profit levels.*
+
+### 🔴 SELL Signal Prediction
+
+![SELL Signal Dashboard](06_sell_signal.png)
+
+*Example of a SELL classification with indicative risk management levels.*
+
+### ⚪ HOLD Signal Prediction
+
+![HOLD Signal Dashboard](11_hold_signal.png)
+
+*Example of a HOLD classification where no entry, stop-loss or take-profit levels are issued.*
+
+### 📈 Interactive Market Visualisation
+
+![Cryptocurrency Market Chart](02_buy_spot_chart.png)
+
+*Interactive candlestick chart displaying market prices, trading volume, ATR and indicative risk levels.*
+
+### 🧠 Explainable AI — SHAP
+
+![SHAP Prediction Explanation](04_buy_shap_explanation.png)
+
+*Feature contribution visualisations explaining individual XGBoost and LightGBM predictions.*
+
+### 📋 Signal History and Outcome Monitoring
+
+![Signal History](10_signal_history.png)
+
+*Historical prediction monitoring, including incorrect predictions, pending outcomes and directional precision.*
+
+---
+
+> These screenshots demonstrate historical application functionality for academic research and simulated trading. They do not establish future prediction accuracy or trading profitability.
+
+---
+
+
+
 The interactive dashboard was developed to present:
 
 - Cryptocurrency market charts
